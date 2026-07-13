@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-labelledby="cartTitle">
+  <title id="cartTitle">Carrinho generico</title>
+  <defs>
+    <linearGradient id="gc-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#05080f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#gc-bg)"/>
+  <rect x="48" y="56" width="704" height="888" rx="32" fill="#020617" stroke="#1e293b" stroke-width="2"/>
+  <text x="80" y="120" fill="#f1f5f9" font-family="system-ui,sans-serif" font-size="28" font-weight="700">Seu pedido</text>
+  <rect x="80" y="160" width="640" height="4" rx="2" fill="#1e293b"/>
+  <rect x="80" y="200" width="640" height="72" rx="12" fill="#0f172a" stroke="#334155"/>
+  <rect x="96" y="218" width="40" height="40" rx="8" fill="#334155"/>
+  <rect x="152" y="220" width="220" height="18" rx="4" fill="#64748b"/>
+  <rect x="152" y="246" width="120" height="14" rx="3" fill="#475569"/>
+  <text x="700" y="242" text-anchor="end" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="18" font-weight="600">R$ 18,00</text>
+  <rect x="80" y="290" width="640" height="72" rx="12" fill="#0f172a" stroke="#334155"/>
+  <rect x="96" y="308" width="40" height="40" rx="8" fill="#334155"/>
+  <rect x="152" y="310" width="260" height="18" rx="4" fill="#64748b"/>
+  <rect x="152" y="336" width="100" height="14" rx="3" fill="#475569"/>
+  <text x="700" y="332" text-anchor="end" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="18" font-weight="600">R$ 12,50</text>
+  <rect x="80" y="400" width="640" height="100" rx="14" fill="#0b1220" stroke="#334155"/>
+  <text x="96" y="448" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="18">Subtotal</text>
+  <text x="700" y="448" text-anchor="end" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="20" font-weight="600">R$ 30,50</text>
+  <text x="96" y="478" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="18">Taxa de entrega</text>
+  <text x="700" y="478" text-anchor="end" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="20" font-weight="600">R$ 7,00</text>
+  <rect x="80" y="530" width="640" height="64" rx="14" fill="#0c4a6e" stroke="#38bdf8"/>
+  <text x="96" y="572" fill="#e0f2fe" font-family="system-ui,sans-serif" font-size="22" font-weight="700">Total</text>
+  <text x="700" y="572" text-anchor="end" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="26" font-weight="800">R$ 37,50</text>
+  <rect x="80" y="640" width="640" height="52" rx="14" fill="#2563eb"/>
+  <text x="400" y="674" text-anchor="middle" fill="#ffffff" font-family="system-ui,sans-serif" font-size="18" font-weight="700">Ir para pagamento</text>
+</svg>

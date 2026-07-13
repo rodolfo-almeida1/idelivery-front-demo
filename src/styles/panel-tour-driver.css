@@ -1,0 +1,90 @@
+@import 'driver.js/dist/driver.css';
+
+/* Tour do painel — visual moderno (sobrescreve defaults do driver.js) */
+.idelivery-panel-tour-popover.driver-popover {
+  max-width: min(22rem, calc(100vw - 2rem));
+  border-radius: 1rem;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.98), rgba(248, 250, 252, 0.96));
+  box-shadow:
+    0 24px 50px -12px rgba(15, 23, 42, 0.35),
+    0 0 0 1px rgba(255, 255, 255, 0.6) inset;
+  backdrop-filter: blur(12px);
+}
+
+.dark .idelivery-panel-tour-popover.driver-popover {
+  border-color: rgba(71, 85, 105, 0.5);
+  background: linear-gradient(145deg, rgba(30, 41, 59, 0.98), rgba(15, 23, 42, 0.96));
+  box-shadow:
+    0 24px 50px -12px rgba(0, 0, 0, 0.55),
+    0 0 0 1px rgba(148, 163, 184, 0.08) inset;
+}
+
+.idelivery-panel-tour-popover .driver-popover-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: rgb(15 23 42);
+}
+
+.dark .idelivery-panel-tour-popover .driver-popover-title {
+  color: rgb(248 250 252);
+}
+
+.idelivery-panel-tour-popover .driver-popover-description {
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: rgb(71 85 105);
+}
+
+.dark .idelivery-panel-tour-popover .driver-popover-description {
+  color: rgb(203 213 225);
+}
+
+.idelivery-panel-tour-popover .driver-popover-progress-text {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: rgb(100 116 139);
+}
+
+.idelivery-panel-tour-popover .driver-popover-footer button {
+  border-radius: 0.6rem;
+  font-weight: 600;
+  font-size: 0.75rem;
+  padding: 0.4rem 0.75rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.idelivery-panel-tour-popover .driver-popover-footer .driver-popover-next-btn {
+  background: linear-gradient(135deg, rgb(59 130 246), rgb(37 99 235));
+  color: white;
+  border: none;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+}
+
+.idelivery-panel-tour-popover .driver-popover-footer .driver-popover-next-btn:hover {
+  transform: translateY(-1px);
+}
+
+.idelivery-panel-tour-popover .driver-popover-footer .driver-popover-prev-btn {
+  background: transparent;
+  color: rgb(71 85 105);
+  border: 1px solid rgb(203 213 225);
+}
+
+.dark .idelivery-panel-tour-popover .driver-popover-footer .driver-popover-prev-btn {
+  color: rgb(203 213 225);
+  border-color: rgb(71 85 105);
+}
+
+.idelivery-panel-tour-popover .driver-popover-close-btn {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.5rem;
+  color: rgb(100 116 139);
+}
+
+.idelivery-panel-tour-popover .driver-popover-close-btn:hover {
+  background: rgba(148, 163, 184, 0.2);
+  color: rgb(51 65 85);
+}

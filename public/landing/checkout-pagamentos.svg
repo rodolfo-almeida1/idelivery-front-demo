@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-labelledby="payTitle">
+  <title id="payTitle">Checkout Pix e cartao</title>
+  <defs>
+    <linearGradient id="cp-bg" x1="0" y1="0" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c1222"/>
+      <stop offset="100%" stop-color="#05080f"/>
+    </linearGradient>
+    <linearGradient id="cp-accent" x1="0" y1="0" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <filter id="cp-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#cp-bg)"/>
+  <rect x="120" y="72" width="560" height="856" rx="48" ry="48" fill="#0f172a" stroke="#1e293b" stroke-width="3"/>
+  <rect x="148" y="120" width="504" height="64" rx="16" fill="#14532d"/>
+  <text x="400" y="162" text-anchor="middle" fill="#bbf7d0" font-family="system-ui,sans-serif" font-size="22" font-weight="600">Pedido em analise</text>
+  <text x="400" y="200" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="18">Escolha como pagar</text>
+  <rect x="180" y="240" width="440" height="120" rx="20" fill="#111827" stroke="#22c55e" stroke-width="2"/>
+  <circle cx="240" cy="300" r="28" fill="#14532d"/>
+  <text x="280" y="288" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="24" font-weight="700">PIX</text>
+  <text x="280" y="322" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="16">QR Code ou copia e cola</text>
+  <rect x="500" y="276" width="88" height="36" rx="8" fill="#166534"/>
+  <text x="544" y="300" text-anchor="middle" fill="#ffffff" font-family="system-ui,sans-serif" font-size="14" font-weight="600">Ativo</text>
+  <rect x="180" y="390" width="440" height="120" rx="20" fill="#111827" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="210" y="420" width="56" height="40" rx="6" fill="url(#cp-accent)" opacity="0.9"/>
+  <text x="290" y="448" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="24" font-weight="700">Cartao</text>
+  <text x="290" y="482" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="16">Credito ou debito (Mercado Pago)</text>
+  <rect x="500" y="430" width="100" height="64" rx="8" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1"/>
+  <rect x="512" y="448" width="76" height="10" rx="3" fill="#64748b"/>
+  <rect x="512" y="468" width="48" height="8" rx="2" fill="#475569"/>
+  <rect x="180" y="560" width="440" height="100" rx="16" fill="#0b1220" stroke="#334155"/>
+  <text x="220" y="612" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="20">Total</text>
+  <text x="580" y="620" text-anchor="end" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="32" font-weight="800">R$ 47,90</text>
+  <rect x="180" y="700" width="440" height="56" rx="14" fill="url(#cp-accent)" filter="url(#cp-glow)"/>
+  <text x="400" y="736" text-anchor="middle" fill="#ffffff" font-family="system-ui,sans-serif" font-size="20" font-weight="700">Continuar</text>
+</svg>
